@@ -9,6 +9,7 @@ function App() {
       <ControlPanel total={lions.length} />
       <CardGrid lions={lions} />
       <hr />
+      <hr />
       <InfoList lions={lions} />
     </div>
   )
